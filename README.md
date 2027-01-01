@@ -1,4 +1,4 @@
-# nckh-textile-defect-deeplearning# NCKH: Nhận diện & Định vị Tự động Lỗi Vải – Đường may bằng Học sâu nhẹ (Lightweight Deep Learning)
+# NCKH: Nhận diện & Định vị Tự động Lỗi Vải – Đường may bằng Học sâu nhẹ (Lightweight Deep Learning)
 
 **Đề tài dự kiến:** Ứng dụng các kiến trúc Học sâu gọn nhẹ (Lightweight CNN / YOLO) kết hợp giải thích thị giác Grad-CAM trong phát hiện tự động lỗi bề mặt vải và đường may  
 **Đơn vị:** Bộ môn Kỹ thuật Dệt May – Khoa Cơ khí, Trường ĐH Bách khoa – ĐHQG TP.HCM  
