@@ -24,7 +24,7 @@
 ### Giai đoạn 2: Tiền xử lý Ảnh & Huấn luyện Mạng Deep Learning (Tuần 4–7)
 | Trạng thái | Tuần | Công việc | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :--- |
-| [ ] | 4 | Khám phá dữ liệu ảnh, cắt patch chuẩn hóa kích thước & chia Train/Val/Test độc lập **trước khi** tăng cường dữ liệu (*Data Augmentation*) | `notebooks/01_image_eda_and_split.ipynb` |
+| [x] | 4 | Khám phá dữ liệu ảnh, cắt patch chuẩn hóa kích thước & chia Train/Val/Test độc lập **trước khi** tăng cường dữ liệu (*Data Augmentation*) | `notebooks/01_image_eda_and_split.ipynb` |
 | [ ] | 5 | Nhánh 1 (Phân loại nhanh): Huấn luyện Transfer Learning so sánh **MobileNetV3-Small, EfficientNet-B0, ResNet-18** (Precision, Recall, F1-score) | `notebooks/02_cnn_classification.ipynb` |
 | [ ] | 6–7 | Nhánh 2 (Khoanh vùng vị trí lỗi thời gian thực): Huấn luyện & so sánh **YOLOv8n vs YOLOv11n** (mAP@0.5, mAP@0.5:0.95, tốc độ xử lý FPS / độ trễ ms) | `notebooks/03_yolo_defect_detection.ipynb` |
 | [ ] | 7 | Phân tích các ca nhận diện nhầm (*False Positive / False Negative* do vân vải dệt, bóng đổ hoặc chỉ cùng màu vải) | Mục phân tích lỗi trong `report/` |
