@@ -16,8 +16,8 @@
 ### Giai đoạn 1: Tổng quan & Chuẩn bị Dữ liệu Ảnh (Tuần 1–3)
 | Trạng thái | Tuần | Công việc | Đầu ra (Deliverable) |
 | :---: | :---: | :--- | :--- |
-| [ ] | 1 | Khởi tạo kho GitHub `nckh-textile-defect-deeplearning` và cấu trúc 5 thư mục chuẩn | Repo hoạt động |
-| [ ] | 1–2 | Tổng hợp 5 bài báo quốc tế (2020–2025) về CNN / YOLO / Anomaly Detection trong kiểm tra lỗi vải & đường may | `literature/review_table.md` |
+| [x] | 1 | Khởi tạo kho GitHub `nckh-textile-defect-deeplearning` và cấu trúc 5 thư mục chuẩn | Repo hoạt động |
+| [x] | 1–2 | Tổng hợp 5 bài báo quốc tế (2020–2025) về CNN / YOLO / Anomaly Detection trong kiểm tra lỗi vải & đường may | `literature/review_table.md` |
 | [ ] | 2 | Thu thập & chuẩn hóa dữ liệu chuẩn công khai: **AITEX Fabric Image Database** (Kaggle) & **Stitch Defect Dataset** (Roboflow YOLO format) | `data/dataset_summary.md` + script tải dữ liệu tự động trên Colab |
 | [ ] | 3 | Phân loại nhóm lỗi theo tiêu chuẩn kiểm hàng ngành may (4-point system / AQL: bỏ mũi, đứt chỉ, nhăn đường may, lỗi sợi/thủng vải) | Bảng chuẩn hóa lỗi kỹ thuật may |
 
